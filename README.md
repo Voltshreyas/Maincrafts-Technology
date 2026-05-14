@@ -41,10 +41,10 @@ Maincrafts-Technology/
 
 ---
 
-*Built with care by [Your Name / Maincrafts Technology].*
+*Built with care by [Shreyas Roy/ Maincrafts Technology].*
 
 ---
 
 **Want to deploy this site?**
-Check out [GitHub Pages](https://pages.github.com/) or **Vercel** for easy deployment!
+Check out [GitHub Pages]([https://pages.github.com/](http://127.0.0.1:5500/index.html)) or **Vercel** for easy deployment!
 
